@@ -8,6 +8,13 @@
 
 [Telegram](https://t.me/RiGeSmKirill) · [Threads](https://www.threads.com/@kirill_dementyev)
 
+<details>
+<summary>Открыть GIF</summary>
+
+<img src="./assets/github-readme.gif" width="220" alt="Рука держит бокал вина">
+
+</details>
+
 ## Инженерный стек
 
 | Направление | Технологии |
